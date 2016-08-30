@@ -1,0 +1,16 @@
+Les options passées à la commande chmod sont indiquées comme ceci :
+chmod options modes fichiers
+Pour un fichier : chmod [u g o a] [+ - =] [r w x] nom_du_fichier
+Pour le contenu d'un répertoire (de façon récursive) : chmod -R [u g o a] [+ - =] [r w x] nom_du_répertoire
+
+|Correspondances de représentation des droits|
+|Droit|	Valeur alphanumérique	|Valeur octale|
+|aucun droit	| ---	0|
+|exécution seulement	|--x	|1|
+|écriture seulement	|-w-	|2|
+|écriture et exécution	|-wx	|3|
+|lecture seulement	|r--	|4|
+|lecture et exécution	|r-x	|5|
+|lecture et écriture	|rw-	|6|
+|tous les droits (lecture, écriture et exécution)	|rwx|	7|
+Exemple: $ chmod 405 test.txt

@@ -1,0 +1,18 @@
+Commandes à (sans doutes utilisé){voir les man des commandes}:
+- echo
+- cat 
+- more (peut probable)
+- less
+- head
+- tail
+- grep
+- sort
+- cut
+- sed 
+- tr
+- wc 
+- ifconfig
+- bc
+- find
+- env 
+- export

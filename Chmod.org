@@ -5,7 +5,7 @@ Pour le contenu d'un répertoire (de façon récursive) : chmod -R [u g o a] [+ 
 
 |Correspondances de représentation des droits|
 |Droit|	Valeur alphanumérique	|Valeur octale|
-|aucun droit	| ---	0|
+|aucun droit	| ---	|0|
 |exécution seulement	|--x	|1|
 |écriture seulement	|-w-	|2|
 |écriture et exécution	|-wx	|3|

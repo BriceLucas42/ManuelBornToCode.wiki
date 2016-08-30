@@ -1,4 +1,3 @@
-# Git Tuto
 - git clone [mettre le lien reçu par 42] [mettre le dossier de destination]
 - git status (voir les changement)
 - si le fichiers n'est pas tracker : git add [filename]

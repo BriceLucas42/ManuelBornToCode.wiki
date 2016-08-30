@@ -1,7 +1,7 @@
--Les options passées à la commande chmod sont indiquées comme ceci :
+- Les options passées à la commande chmod sont indiquées comme ceci :
 chmod options modes fichiers
--Pour un fichier : chmod [u g o a] [+ - =] [r w x] nom_du_fichier
--Pour le contenu d'un répertoire (de façon récursive) : chmod -R [u g o a] [+ - =] [r w x] nom_du_répertoire
+- Pour un fichier : chmod [u g o a] [+ - =] [r w x] nom_du_fichier
+- Pour le contenu d'un répertoire (de façon récursive) : chmod -R [u g o a] [+ - =] [r w x] nom_du_répertoire
 
 |Correspondances de représentation des droits|
 |Droit|	Valeur alphanumérique	|Valeur octale|
